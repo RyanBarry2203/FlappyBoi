@@ -1,0 +1,29 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# IDE stuff
+.vs/
+.idea/
+*.DotSettings.user
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+
